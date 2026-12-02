@@ -1,0 +1,71 @@
+/* Glo Concept: Christmas layer (only applies when html.xmas is set by assets/xmas.js) */
+
+/* gold string lights hanging under the fixed nav */
+.xmas nav .xlights{position:absolute;left:0;top:100%;margin-top:-1px;pointer-events:none;overflow:visible;z-index:5}
+.xmas .xlights path{fill:none;stroke:#6f5a2c;stroke-width:1.1}
+.xmas .xlights .bulb{animation:xtwinkle 1.8s ease-in-out infinite alternate}
+@keyframes xtwinkle{from{opacity:.35}to{opacity:1;filter:drop-shadow(0 0 6px currentColor)}}
+
+/* santa hat on the G mark */
+.xmas nav a > img{overflow:visible}
+.xmas nav .xlogo{position:relative;display:inline-flex}
+.xmas nav .xhat{position:absolute;width:24px;left:-7px;top:-12px;rotate:-24deg;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+
+/* hero */
+.xmas .xsnow{position:absolute;inset:0;width:100%;height:100%;z-index:15;pointer-events:none}
+.xmas .xbaubles{position:absolute;inset:0;z-index:15;pointer-events:none}
+.xmas .xbauble{position:absolute;top:0;display:flex;flex-direction:column;align-items:center;transform-origin:50% 0;animation:xswing var(--dur) ease-in-out infinite alternate}
+.xmas .xbauble i{width:1.5px;height:var(--len);background:linear-gradient(rgba(227,194,122,.25),#B89146)}
+.xmas .xbauble b{position:relative;width:var(--s);height:var(--s);border-radius:50%;margin-top:4px;
+  background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.8),transparent 28%),radial-gradient(circle at 50% 50%,var(--c),color-mix(in srgb,var(--c),#000 40%));
+  box-shadow:0 10px 24px -8px color-mix(in srgb,var(--c),transparent 25%)}
+.xmas .xbauble b::before{content:"";position:absolute;left:50%;top:-6px;width:11px;height:7px;translate:-50% 0;border-radius:2px;background:linear-gradient(#f0d98c,#8d6d2a)}
+.xmas .b1{left:6%}.xmas .b2{left:12%}.xmas .b3{right:8%}.xmas .b4{right:14%}.xmas .b5{right:3%}
+@keyframes xswing{from{rotate:-5deg}to{rotate:5deg}}
+
+.xmas .xgreet{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:8px 18px;border:1px solid rgba(184,145,70,.6);
+  background:rgba(15,15,15,.45);backdrop-filter:blur(4px);color:#F9F8F4;font-size:11px;letter-spacing:.25em;text-transform:uppercase}
+.xmas .xgreet-row{display:flex;justify-content:center;width:100%}
+.xmas .xgreet span{color:#E3C27A}
+.xmas .xgreet em{font-style:normal}
+
+/* product cards: a small gold gift ribbon in the corner */
+.xmas .xgift{position:absolute;top:14px;left:14px;z-index:2;padding:5px 10px;background:#0f0f0f;color:#E3C27A;
+  font-size:9px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+
+/* hero scene: snow drift, trees with gifts, snowman */
+.xmas .xdrift{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;pointer-events:none;z-index:16}
+.xmas .xtrees{position:absolute;left:3%;bottom:16px;display:flex;align-items:flex-end;gap:3px;z-index:17;pointer-events:none}
+.xmas .xtree{width:auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+.xmas .xgiftbox{width:auto;margin-bottom:2px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3))}
+.xmas .xstar{transform-origin:20px 5px;animation:starGlow 1.8s var(--d) ease-in-out infinite alternate}
+@keyframes starGlow{to{filter:drop-shadow(0 0 4px #E3C27A);scale:1.15}}
+.xmas .xsnowman{position:absolute;right:3%;bottom:20px;height:88px;z-index:17;pointer-events:none;overflow:visible;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35));
+  transform-origin:50% 100%;animation:wobble 3.5s ease-in-out infinite}
+@keyframes wobble{0%,100%{rotate:-2deg}50%{rotate:2deg}}
+
+/* snow bunnies */
+.bunny{position:fixed;left:0;bottom:8px;width:calc(60px * var(--sz,1));z-index:45;pointer-events:none}
+.bun-hop{animation:hop .52s cubic-bezier(.4,0,.6,1) infinite;transform-origin:50% 100%}
+.bunny svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 3px 5px rgba(15,15,15,.35))}
+.bunny.left svg{transform:scaleX(-1)}
+.bunny .scarf{transform-origin:38px 30px;animation:flap .26s ease-in-out infinite alternate}
+@keyframes flap{to{rotate:14deg}}
+@keyframes hop{
+  0%{transform:translateY(0) scale(1.1,.9)}
+  12%{transform:translateY(-4px) scale(.96,1.05)}
+  50%{transform:translateY(-26px) rotate(-7deg)}
+  88%{transform:translateY(-3px) scale(.98,1.02)}
+  100%{transform:translateY(0) scale(1.1,.9)}}
+.bun-shadow{position:absolute;left:18%;right:18%;bottom:-3px;height:5px;border-radius:50%;background:rgba(15,15,15,.22);animation:bshadow .52s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes bshadow{50%{transform:scaleX(.55);opacity:.45}}
+.puff{position:fixed;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;z-index:44;pointer-events:none;
+  background:radial-gradient(circle,#fff 40%,rgba(243,234,210,.75));box-shadow:0 0 0 1px rgba(184,145,70,.35);animation:puff .8s ease-out forwards}
+@keyframes puff{to{transform:scale(2.6) translateY(-6px);opacity:0}}
+
+/* footer */
+.xmas .xfoot{display:block;margin-top:8px;color:#B89146;letter-spacing:.08em}
+
+@media (max-width:1023px){.xmas .b2,.xmas .b4{display:none}.xmas .xsnowman{height:64px}.xmas .xtrees{transform:scale(.78);transform-origin:left bottom}}
+@media (max-width:640px){.xmas section.relative.w-full > .relative.z-20{padding-top:76px}.xmas .xbaubles{display:none}.xmas .xgreet{font-size:10px;letter-spacing:.18em;padding:6px 14px;margin-bottom:14px}.xmas .xgreet em{display:none}}
+@media (prefers-reduced-motion:reduce){.bunny,.puff{display:none}.xmas .xbauble,.xmas .xlights .bulb{animation:none}}
