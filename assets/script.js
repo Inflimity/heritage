@@ -150,3 +150,17 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
+// "Order Now" on a product card: jump to the contact form with the product filled in
+document.addEventListener('click', (e) => {
+    const a = e.target.closest('[data-product]');
+    if (!a) return;
+    const form = document.querySelector('#contact form');
+    if (!form) return;
+    e.preventDefault();
+    const sel = form.querySelector('select[name="request_type"]');
+    const msg = form.querySelector('textarea[name="message"]');
+    if (sel) sel.value = 'Product Order';
+    if (msg) { msg.value = `Hi, I'd like to order the ${a.dataset.product}. Please send me the price and delivery details.`; }
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => (form.querySelector('input[name="name"]') || msg)?.focus({ preventScroll: true }), 700);
+});

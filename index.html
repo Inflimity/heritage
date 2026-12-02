@@ -8,6 +8,11 @@
 
     <!-- SEO Meta Tags -->
     <title>Glo Concept | Enterprise IT & Wellness Technology</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/assets/brand/favicon-small.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0f0f0f">
     <meta name="description"
         content="Glo Concept bridges the gap between enterprise IT infrastructure and personal wellness technology. Explore our IT solutions, ergonomic gaming gear, and advanced light therapy devices.">
     <meta name="keywords"
@@ -21,7 +26,7 @@
     <meta property="og:title" content="Glo Concept | Enterprise IT & Wellness Technology">
     <meta property="og:description"
         content="Precision engineering meets curated lifestyle. We provide enterprise IT infrastructure solutions and premium personal wellness technology.">
-    <meta property="og:image" content="https://www.gloconceptservices.com/assets/img/bg1.avif">
+    <meta property="og:image" content="https://www.gloconceptservices.com/assets/img/og-image.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
@@ -29,7 +34,7 @@
     <meta property="twitter:title" content="Glo Concept | Enterprise IT & Wellness Technology">
     <meta property="twitter:description"
         content="Precision engineering meets curated lifestyle. We provide enterprise IT infrastructure solutions and premium personal wellness technology.">
-    <meta property="twitter:image" content="https://www.gloconceptservices.com/assets/img/bg1.avif">
+    <meta property="twitter:image" content="https://www.gloconceptservices.com/assets/img/og-image.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
@@ -81,8 +86,7 @@
         id="navbar">
         <div class="max-w-7xl mx-auto px-6 h-24 flex justify-between items-center">
             <a href="index.html"
-                class="font-serif text-2xl font-bold tracking-wider hover:text-brand-gold transition duration-300">
-                GLO<span class="text-brand-gold"> </span>CONCEPT
+                class="flex items-center gap-3 font-serif text-2xl font-bold tracking-wider hover:text-brand-gold transition duration-300"><img src="assets/brand/logo-mark.svg" alt="" width="40" height="40" class="w-10 h-10"><span>GLO CONCEPT</span>
             </a>
 
             <div class="hidden md:flex space-x-8 text-xs uppercase tracking-[0.2em] font-medium text-gray-500">
@@ -94,10 +98,8 @@
                 <a href="#contact" class="hover:text-brand-gold transition relative group py-2">Contact</a>
             </div>
 
-            <button
-                class="px-8 py-3 border border-brand-dark text-xs uppercase tracking-widest hover:bg-brand-dark hover:text-white transition duration-500 hidden md:block">
-                Client Portal
-            </button>
+            <a href="retail.html"
+                class="px-8 py-3 border border-brand-dark text-xs uppercase tracking-widest hover:bg-brand-dark hover:text-white transition duration-500 hidden md:block">Shop Now</a>
 
             <button id="mobile-menu-btn"
                 class="md:hidden text-2xl text-brand-dark hover:text-brand-gold transition focus:outline-none">
@@ -117,10 +119,8 @@
                     onclick="closeMenu()">Retail</a>
                 <a href="#contact" class="text-sm uppercase tracking-widest font-medium hover:text-brand-gold"
                     onclick="closeMenu()">Contact</a>
-                <button
-                    class="w-full py-4 bg-brand-dark text-white text-xs uppercase tracking-widest hover:bg-brand-gold transition duration-300">
-                    Client Portal
-                </button>
+                <a href="retail.html"
+                    class="w-full py-4 bg-brand-dark text-white text-xs uppercase tracking-widest hover:bg-brand-gold transition duration-300">Shop Now</a>
             </div>
         </div>
     </nav>
@@ -130,25 +130,25 @@
 
 
         <div id="hero-carousel" class="absolute inset-0 w-full h-full">
-            <img src="assets/img/bg1.avif" class="carousel-item opacity-100 object-cover w-full h-full"
+            <img src="assets/img/bg1.webp" class="carousel-item opacity-100 object-cover w-full h-full"
                 alt="Data Center">
 
-            <img src="assets/img/itconsul2.jpg" class="carousel-item opacity-0 object-cover w-full h-full"
+            <img src="assets/img/itconsul2.webp" class="carousel-item opacity-0 object-cover w-full h-full"
                 alt="Modern Office">
 
-            <img src="assets/img/bg2.avif" class="carousel-item opacity-0 object-cover w-full h-full"
+            <img src="assets/img/bg2.webp" class="carousel-item opacity-0 object-cover w-full h-full"
                 alt="Red Light Therapy">
 
-            <img src="assets/img/bg3.avif" class="carousel-item opacity-0 object-cover w-full h-full"
+            <img src="assets/img/bg3.webp" class="carousel-item opacity-0 object-cover w-full h-full"
                 alt="Modern Office">
 
-            <img src="assets/img/itconsul.jpg" class="carousel-item opacity-0 object-cover w-full h-full"
+            <img src="assets/img/itconsul.webp" class="carousel-item opacity-0 object-cover w-full h-full"
                 alt="Modern Office">
 
-            <img src="assets/img/lt2.jpg" class="carousel-item opacity-0 object-cover w-full h-full"
+            <img src="assets/img/lt2.webp" class="carousel-item opacity-0 object-cover w-full h-full"
                 alt="Red Light Therapy">
 
-            <img src="assets/img/lt3.jpg" class="carousel-item opacity-0 object-cover w-full h-full"
+            <img src="assets/img/lt3.webp" class="carousel-item opacity-0 object-cover w-full h-full"
                 alt="Red Light Therapy">
 
 
@@ -203,7 +203,7 @@
                 <p class="text-[10px] uppercase tracking-[0.2em] text-gray-400 mt-3">Global Marketplaces</p>
             </div>
             <div class="group cursor-default">
-                <p class="font-serif text-5xl text-brand-dark group-hover:text-brand-gold transition duration-500">5k
+                <p class="font-serif text-5xl text-brand-dark group-hover:text-brand-gold transition duration-500">5k+
                 </p>
                 <p class="text-[10px] uppercase tracking-[0.2em] text-gray-400 mt-3">Units Sold</p>
             </div>
@@ -274,8 +274,7 @@
                             class="text-4xl font-serif text-brand-gold mb-4 block group-hover:scale-110 transition origin-left">02.</span>
                         <h3 class="text-2xl font-serif mb-4">Gaming Ergonomics</h3>
                         <p class="text-sm text-gray-500 group-hover:text-gray-300 leading-relaxed">
-                            Next-gen gaming pillows and lumbar supports. Designed with high-density memory foam to
-                            sustain posture during marathon sessions.
+                            Gaming pillows and arm supports with soft, premium filling that keep you comfortable through long sessions.
                         </p>
                     </div>
                     <div class="bg-brand-light p-10 hover:bg-brand-dark hover:text-white transition duration-500 group hover:-translate-y-2 shadow-sm hover:shadow-2xl animate-on-scroll"
@@ -294,8 +293,7 @@
                             class="text-4xl font-serif text-brand-gold mb-4 block group-hover:scale-110 transition origin-left">04.</span>
                         <h3 class="text-2xl font-serif mb-4">Quality Assurance</h3>
                         <p class="text-sm text-gray-500 group-hover:text-gray-300 leading-relaxed">
-                            Every item in our inventory undergoes rigorous stress-testing and quality certification
-                            before it reaches your doorstep.
+                            Every item we stock is checked before it ships, and we only list products we would use ourselves.
                         </p>
                     </div>
                 </div>
@@ -307,8 +305,7 @@
                         <span class="text-brand-gold text-xs uppercase tracking-widest font-bold">Featured Launch</span>
                         <h3 class="font-serif text-3xl mt-4 mb-6">The Apex-G Pillow Series</h3>
                         <p class="text-gray-600 text-sm leading-relaxed mb-6">
-                            Our most successful ergonomic launch of 2024. Integrating cooling-gel technology and
-                            adaptive neck support, the Apex-G has redefined comfort for over 5,000 gamers worldwide.
+                            Our best-selling gaming pillow. Premium Dacron filling, robust zips and a twist-and-clip design that packs away when the session is over.
                         </p>
                         <a href="#retail"
                             class="inline-flex items-center text-xs uppercase tracking-widest font-bold hover:text-brand-gold transition">
@@ -316,7 +313,7 @@
                         </a>
                     </div>
                     <div class="h-64 bg-gray-200 w-full relative overflow-hidden group">
-                        <img src="assets/img/digital2.jpg"
+                        <img src="assets/img/digital2.webp"
                             class="w-full h-full object-cover transition duration-700 group-hover:scale-105"
                             alt="Gaming Setup">
                         <div class="absolute inset-0 bg-brand-dark/10 group-hover:bg-transparent transition"></div>
@@ -365,7 +362,7 @@
                     </h2>
 
                     <p class="text-gray-400 text-lg leading-relaxed mb-8 font-light">
-                        Our flagship Halo devices utilize clinical-grade Near-Infrared (NIR) and Red Light wavelengths.
+                        Our flagship Halo devices utilize professional-grade Near-Infrared (NIR) and Red Light wavelengths.
                         By stimulating the mitochondria, we accelerate the body's natural healing process, reduce
                         inflammation, and rejuvenate skin at a cellular level.
                     </p>
@@ -415,7 +412,7 @@
 
                 <div class="relative h-[600px] animate-on-scroll" style="transition-delay: 200ms;">
                     <div class="absolute inset-0 bg-gray-800 overflow-hidden rounded-sm shadow-2xl">
-                        <img src="assets/img/lt1.jpg" alt="Woman using Light Therapy"
+                        <img src="assets/img/lt1.webp" alt="Woman using Light Therapy"
                             class="w-full h-full object-cover opacity-80 hover:scale-105 transition duration-[1.5s]">
                     </div>
 
@@ -433,13 +430,49 @@
     </section>
 
 
+    <section id="categories" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-14">
+                <span class="text-brand-gold font-bold tracking-[0.2em] uppercase text-xs">Shop by category</span>
+                <h2 class="font-serif text-4xl md:text-5xl mt-4">Everything in one place</h2>
+                <p class="text-gray-500 mt-4 max-w-xl mx-auto">From full-body light therapy to the keyboard on your desk, every product is checked by us before it ships.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="retail.html#light" class="group relative h-80 overflow-hidden block">
+                    <img src="assets/img/products/full-body-canopy.webp" alt="Light Therapy" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-6 text-white"><p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-1">6 products</p>
+                        <h3 class="font-serif text-2xl">Light Therapy</h3><span class="text-xs uppercase tracking-widest opacity-80 group-hover:opacity-100">Shop now &rarr;</span></div>
+                </a>
+                <a href="retail.html#recovery" class="group relative h-80 overflow-hidden block">
+                    <img src="assets/img/products/massage-gun.webp" alt="Recovery &amp; Massage" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-6 text-white"><p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-1">4 products</p>
+                        <h3 class="font-serif text-2xl">Recovery &amp; Massage</h3><span class="text-xs uppercase tracking-widest opacity-80 group-hover:opacity-100">Shop now &rarr;</span></div>
+                </a>
+                <a href="retail.html#audio" class="group relative h-80 overflow-hidden block">
+                    <img src="assets/img/products/sony-wh-ch720n.webp" alt="Audio &amp; Gaming" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-6 text-white"><p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-1">4 products</p>
+                        <h3 class="font-serif text-2xl">Audio &amp; Gaming</h3><span class="text-xs uppercase tracking-widest opacity-80 group-hover:opacity-100">Shop now &rarr;</span></div>
+                </a>
+                <a href="retail.html#accessories" class="group relative h-80 overflow-hidden block">
+                    <img src="assets/img/products/mechanical-keyboard.webp" alt="Computer Accessories" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-6 text-white"><p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-1">9 products</p>
+                        <h3 class="font-serif text-2xl">Computer Accessories</h3><span class="text-xs uppercase tracking-widest opacity-80 group-hover:opacity-100">Shop now &rarr;</span></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <section id="retail" class="py-24 bg-brand-light border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-16 animate-on-scroll">
                 <span class="text-brand-dark font-bold tracking-[0.2em] uppercase text-xs block opacity-50">Division
                     02</span>
                 <span class="text-brand-gold font-bold tracking-[0.2em] uppercase text-xs">The Collection</span>
-                <h2 class="font-serif text-5xl md:text-6xl mt-4">Wellness Essentials</h2>
+                <h2 class="font-serif text-5xl md:text-6xl mt-4">Featured Products</h2>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8 mb-20 border-b border-gray-200 pb-12">
@@ -449,130 +482,84 @@
                         <i class="fa-solid fa-dna text-xl"></i>
                     </div>
                     <h4 class="font-serif text-xl mb-3">Cellular Repair</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">Red light therapy stimulates collagen production at
-                        a mitochondrial level.</p>
+                    <p class="text-sm text-gray-500 leading-relaxed">Red light supports your skin’s natural collagen production.</p>
                 </div>
                 <div class="text-center px-4 animate-on-scroll" style="transition-delay: 200ms;">
                     <div
                         class="w-16 h-16 border border-gray-200 rounded-full mx-auto mb-6 flex items-center justify-center text-brand-gold group hover:bg-brand-gold hover:text-white transition duration-500 hover:border-brand-gold">
                         <i class="fa-solid fa-flask text-xl"></i>
                     </div>
-                    <h4 class="font-serif text-xl mb-3">Clean Chemistry</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">Our cosmetics are free from parabens, sulfates, and
-                        artificial fragrances.</p>
+                    <h4 class="font-serif text-xl mb-3">UV-Free Light</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed">Red and near-infrared light only. No UV, no chemicals, no downtime.</p>
                 </div>
                 <div class="text-center px-4 animate-on-scroll" style="transition-delay: 300ms;">
                     <div
                         class="w-16 h-16 border border-gray-200 rounded-full mx-auto mb-6 flex items-center justify-center text-brand-gold group hover:bg-brand-gold hover:text-white transition duration-500 hover:border-brand-gold">
                         <i class="fa-solid fa-check-double text-xl"></i>
                     </div>
-                    <h4 class="font-serif text-xl mb-3">Verified Efficacy</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">All devices are FDA registered and clinically
-                        tested for safe home use.</p>
+                    <h4 class="font-serif text-xl mb-3">Approved Suppliers</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed">Every device comes from FDA-registered manufacturers and is checked by us before it ships.</p>
                 </div>
             </div>
 
-            <div class="grid lg:grid-cols-3 gap-12 items-center">
-
-
-                <div class="group relative" style="transition-delay: 100ms;">
-                    <div
-                        class="h-[300px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                        <img src="assets/img/ltproduct1.jpeg"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Light Torch">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                            <h3 class="font-serif text-xl">Sonic-Beam Torch</h3>
-                            <p class="text-xs text-red-400 font-bold mb-4">Oral & Ear Care Spec</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">View
-                                Product</a>
-                        </div>
+            <!-- products:home-featured -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/full-body-canopy.webp" alt="Halo Elite Max" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Light Therapy</p>
+                        <h3 class="font-serif text-xl mb-2">Halo Elite Max</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Full-body LED canopy. Lie back and cover yourself from head to toe with red and near-infrared light in one session.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Halo Elite Max" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-                <div class="group relative" style="transition-delay: 200ms;">
-                    <div
-                        class="h-[300px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                        <img src="assets/img/ltproduct2.jpeg"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Growth Cap">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                            <h3 class="font-serif text-xl">Follicle-Stim Cap</h3>
-                            <p class="text-xs text-red-400 font-bold mb-4">Scalp Rejuvenation</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Buy
-                                Now</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/led-dome.webp" alt="Halo Dome" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Light Therapy</p>
+                        <h3 class="font-serif text-xl mb-2">Halo Dome</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Tabletop LED dome that covers the face, neck and chest. Rest your head inside and relax.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Halo Dome" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-                <div class="group relative">
-                    <div
-                        class="h-[300px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                        <img src="assets/img/digital1.jpg"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Knee Wrap">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                            <h3 class="font-serif text-xl">Knee-Recovery Pro</h3>
-                            <p class="text-xs text-red-400 font-bold mb-4">Triple-Wavelength NIR</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Shop
-                                Recovery</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/flex-face-mask.webp" alt="Dermal-Photon Mask" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Skin Care</p>
+                        <h3 class="font-serif text-xl mb-2">Dermal-Photon Mask</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Flexible red + near-infrared face mask with adjustable straps. Hands-free, 3 to 5 sessions a week.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Dermal-Photon Mask" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-
-                <div class="group relative" style="transition-delay: 200ms;">
-                    <div
-                        class="h-[300px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                        <img src="assets/img/digital3.jpg"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Sony Headphones">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                            <h3 class="font-serif text-xl">Sony Headphones</h3>
-                            <p class="text-xs text-brand-gold font-bold mb-4">$45.00</p>
-                            <a href="https://www.amazon.com/WH-CH720-Canceling-Wireless-Bluetooth-Headphones/dp/B0BVPNJP1C?th=1"
-                                class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Walmart</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/red-light-panel.webp" alt="Apex-NIR Recovery Panel" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Recovery</p>
+                        <h3 class="font-serif text-xl mb-2">Apex-NIR Recovery Panel</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Red + near-infrared LED panel on a stand. Place it beside you for back, legs and post-workout recovery.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Apex-NIR Recovery Panel" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-                <div class="group relative">
-                    <div
-                        class="h-[300px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                        <img src="assets/img/ltproduct3.jpeg"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="SSD">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                            <h3 class="font-serif text-xl">Fast-Lane 2TB SSD</h3>
-                            <p class="text-xs text-brand-gold font-bold mb-4">$210.00</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Buy
-                                on Amazon</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/sony-wh-ch720n.webp" alt="Sony WH-CH720N" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Audio</p>
+                        <h3 class="font-serif text-xl mb-2">Sony WH-CH720N</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Lightweight wireless noise-cancelling headphones with long battery life.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$45.00</span><a href="https://www.amazon.com/dp/B0BVPNJP1C" target="_blank" rel="noopener" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Buy on Amazon</a></div>
                     </div>
                 </div>
-
-                <div class="group relative bg-white shadow-sm border border-gray-100 overflow-hidden h-[300px]">
-                    <img src="assets/img/digital4.webp"
-                        class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
-                    <div
-                        class="absolute bottom-0 w-full bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                        <h3 class="font-serif text-xl">Brand New Jlab Headphones</h3>
-                        <p class="text-xs text-red-400 mb-4">Headphones</p>
-                        <a href="https://www.ebay.com/itm/136882731093?chn=ps&norover=1&mkevt=1&mkrid=711-153320-877651-5&mkcid=2&itemid=136882731093&targetid=325425753764&device=c&mktype=pla&googleloc=9198752&poi=&campaignid=20797223261&mkgroupid=156754070580&rlsatarget=pla-325425753764&abcId=&merchantid=6296724&gad_source=1&gad_campaignid=20797223261&gbraid=0AAAAAD_QDh8Rtn-2gTamCgUDOnXcGbaic&gclid=Cj0KCQiApfjKBhC0ARIsAMiR_Is8ICALOQDWIsIcfm_XmP-Aro6WikBY2RQ-aDDGoOMAAErugQkz5XgaArI5EALw_wcB"
-                            class="block w-full py-3 bg-red-600 text-center text-[10px] uppercase font-bold tracking-widest">Buy
-                            Now</a>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/shiatsu-neck-massager.webp" alt="Shiatsu Neck &amp; Back Massager" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Massage</p>
+                        <h3 class="font-serif text-xl mb-2">Shiatsu Neck &amp; Back Massager</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Kneading shiatsu pillow with a soothing heat glow. Use it on your neck, shoulders, back or calves.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Shiatsu Neck &amp; Back Massager" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
             </div>
+            <!-- /products -->
         </div>
         </div>
 
@@ -581,163 +568,6 @@
                 class="inline-block border border-brand-dark px-16 py-4 uppercase tracking-widest text-xs font-bold hover:bg-brand-dark hover:text-white transition duration-300 hover:shadow-lg">View
                 Full Catalog</a>
         </div>
-        </div>
-    </section>
-
-    <section class="py-24 bg-white overflow-hidden" id="testimonials">
-        <div class="max-w-7xl mx-auto px-6 mb-16 text-center">
-            <span class="text-brand-gold font-bold tracking-[0.2em] uppercase text-xs block mb-4">Community
-                Feedback</span>
-            <h2 class="font-serif text-4xl md:text-5xl">Trusted Voices</h2>
-        </div>
-
-        <div class="relative flex">
-            <div class="testimonial-track">
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"Glo Concept fixed our slow office
-                        network in a weekend. Everything just works now. Amazing team!"</p>
-                    <p class="font-bold text-sm">David Okonjo</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"I use the Halo light for my knee pain
-                        every morning. It's been a life changer for my daily walks."</p>
-                    <p class="font-bold text-sm">Martha Stewart</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"The Titan headset is so comfortable. I
-                        wear it for 8 hours a day in meetings and my ears never hurt."</p>
-                    <p class="font-bold text-sm">Kevin T.</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"They helped us move all our files to
-                        the cloud safely. No more worrying about server crashes."</p>
-                    <p class="font-bold text-sm">Linda Nwosu</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"Best gaming pillow ever. My neck pain
-                        disappeared after just two days of using it."</p>
-                    <p class="font-bold text-sm">Ahmed Musa</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"The facial mask really cleared up my
-                        skin. My friends keeps asking what my secret is!"</p>
-                    <p class="font-bold text-sm">Bisi Adeleke</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"Fast delivery and the mouse is super
-                        smooth. Glo Concept is my new favorite tech shop."</p>
-                    <p class="font-bold text-sm">Chris Evans</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"Professional team. They built our
-                        company website and it's brought in so many new clients."</p>
-                    <p class="font-bold text-sm">Sarah Jenkins</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"Finally found a shop that understands
-                        both IT and wellness. Great customer service!"</p>
-                    <p class="font-bold text-sm">Michael Cho</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"The light mat is perfect for after the
-                        gym. I feel so much less sore the next day."</p>
-                    <p class="font-bold text-sm">Jessica Wu</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"High quality build on all the gadgets
-                        I've bought. You can tell they care about what they sell."</p>
-                    <p class="font-bold text-sm">Robert Brown</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"I was confused about what I needed,
-                        but their chat support helped me pick the perfect setup."</p>
-                    <p class="font-bold text-sm">Amara Okafor</p>
-                </div>
-
-                <div class="testimonial-card bg-brand-light p-8 border border-gray-100 rounded-sm">
-                    <div class="flex text-brand-gold gap-1 mb-4 text-[10px]">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                            class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-500 italic text-sm mb-6 leading-relaxed">"Glo Concept fixed our slow office
-                        network in a weekend. Everything just works now."</p>
-                    <p class="font-bold text-sm">David Okonjo</p>
-                </div>
-
-            </div>
         </div>
     </section>
 
@@ -768,8 +598,7 @@
                             <i class="fa-solid fa-plus text-brand-gold text-xs"></i>
                         </div>
                         <div class="faq-content">
-                            <p class="text-gray-500 text-sm leading-relaxed">Everything we sell comes with a 2-year
-                                warranty. If it's a factory fault, we replace it for free.</p>
+                            <p class="text-gray-500 text-sm leading-relaxed">Everything we sell comes with a 6-month warranty. If it's a factory fault, we replace it for free.</p>
                         </div>
                     </div>
                 </div>
@@ -796,8 +625,7 @@
                             <i class="fa-solid fa-plus text-brand-gold text-xs"></i>
                         </div>
                         <div class="faq-content">
-                            <p class="text-gray-500 text-sm leading-relaxed">Yes, it's 100% natural and UV-free. It uses
-                                warm light to help your body heal itself without chemicals.</p>
+                            <p class="text-gray-500 text-sm leading-relaxed">Yes. It is UV-free and drug-free. Follow each device’s guide, and check with your doctor first if you are pregnant, photosensitive or on medication.</p>
                         </div>
                     </div>
                 </div>
@@ -912,6 +740,7 @@
                                     class="peer w-full bg-transparent border-b border-gray-300 py-3 text-brand-dark focus:outline-none focus:border-brand-gold transition-colors appearance-none cursor-pointer">
                                     <option value="" disabled selected class="text-gray-400">Select Request Type
                                     </option>
+                                    <option value="Product Order">Product Order</option>
                                     <option value="General Consultation">General Consultation</option>
                                     <option value="Enterprise IT Procurement">Enterprise IT Procurement</option>
                                     <option value="Wholesale Distribution">Wholesale Distribution</option>
@@ -992,8 +821,7 @@
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
 
             <div class="space-y-6">
-                <a href="index.html" class="font-serif text-3xl text-white block">GLO<span class="text-brand-gold">
-                    </span>CONCEPT</a>
+                <a href="index.html" class="font-serif text-3xl text-white flex items-center gap-3"><img src="assets/brand/logo-mark-light.svg" alt="" width="44" height="44" class="w-11 h-11"><span>GLO CONCEPT</span></a>
                 <p class="text-sm leading-relaxed text-gray-500 max-w-xs">
                     Your destination for premium computer hardware and natural healing technology. We bring high-end
                     tech into your daily life.
@@ -1025,14 +853,10 @@
             <div>
                 <h5 class="text-white uppercase tracking-widest text-xs font-bold mb-8">Healing Light</h5>
                 <ul class="space-y-4 text-sm">
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Body Recovery
-                            Panels</a></li>
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Skin Health
-                            Masks</a></li>
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Muscle Pain
-                            Belts</a></li>
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Sleep Better
-                            Lights</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Handheld Wands</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">LED Face Masks</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Recovery Panels</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Full-Body Canopies</a></li>
                 </ul>
             </div>
 
@@ -1051,7 +875,7 @@
 
         <div class="border-t border-gray-800 pt-10 mt-8">
             <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
-                <p class="text-xs text-gray-600">© 2026 Glo Concept Inc. All rights reserved.</p>
+                <p class="text-xs text-gray-600">© 2026 Glo Concept Inc. All rights reserved. <span class="block mt-1 text-[10px]">Product photos: Your Best Digs, Tiia Monto, Tracey98, Tony Webster, phithanhviet, androidPT.Oficial, Kaeru (CC BY). Others supplied or CC0.</span></p>
                 <div class="flex space-x-8 mt-4 md:mt-0">
                     <a href="#" class="text-xs text-gray-600 hover:text-white transition">Privacy Policy</a>
                     <a href="#" class="text-xs text-gray-600 hover:text-white transition">Shipping Info</a>

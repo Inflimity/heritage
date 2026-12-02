@@ -7,6 +7,11 @@
 
     <!-- SEO Meta Tags -->
     <title>Shop Premium Tech & Wellness | Glo Concept Store</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/assets/brand/favicon-small.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0f0f0f">
     <meta name="description"
         content="Discover our Master Collection of high-performance tech accessories and healing light therapy devices. Trusted quality for home and office.">
     <meta name="keywords"
@@ -56,8 +61,7 @@
         id="navbar">
         <div class="max-w-7xl mx-auto px-6 h-24 flex justify-between items-center">
             <a href="index.html"
-                class="font-serif text-2xl font-bold tracking-wider hover:text-brand-gold transition duration-300">
-                GLO<span class="text-brand-gold"> </span>CONCEPT
+                class="flex items-center gap-3 font-serif text-2xl font-bold tracking-wider hover:text-brand-gold transition duration-300"><img src="assets/brand/logo-mark.svg" alt="" width="40" height="40" class="w-10 h-10"><span>GLO CONCEPT</span>
             </a>
             <div class="hidden md:flex space-x-8 text-xs uppercase tracking-[0.2em] font-medium text-gray-500">
                 <a href="index.html" class="hover:text-brand-gold transition py-2">About</a>
@@ -66,9 +70,8 @@
                 <a href="retail.html" class="text-brand-gold transition py-2">Retail</a>
                 <a href="#contact" class="hover:text-brand-gold transition py-2">Contact</a>
             </div>
-            <button
-                class="px-8 py-3 border border-brand-dark text-xs uppercase tracking-widest hover:bg-brand-dark hover:text-white transition hidden md:block">Client
-                Portal</button>
+            <a href="retail.html"
+                class="px-8 py-3 border border-brand-dark text-xs uppercase tracking-widest hover:bg-brand-dark hover:text-white transition hidden md:block">Shop Now</a>
             <button id="mobile-menu-btn" class="md:hidden text-2xl text-brand-dark"><i
                     class="fa-solid fa-bars"></i></button>
         </div>
@@ -86,17 +89,15 @@
                     onclick="closeMenu()">Retail</a>
                 <a href="#contact" class="text-sm uppercase tracking-widest font-medium hover:text-brand-gold"
                     onclick="closeMenu()">Contact</a>
-                <button
-                    class="w-full py-4 bg-brand-dark text-white text-xs uppercase tracking-widest hover:bg-brand-gold transition duration-300">
-                    Client Portal
-                </button>
+                <a href="retail.html"
+                    class="w-full py-4 bg-brand-dark text-white text-xs uppercase tracking-widest hover:bg-brand-gold transition duration-300">Shop Now</a>
             </div>
         </div>
     </nav>
 
     <section class="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div id="hero-carousel" class="absolute inset-0 w-full h-full">
-            <img src="assets/img/retail.jpg" class="carousel-item opacity-100 object-cover w-full h-full"
+            <img src="assets/img/retail.webp" class="carousel-item opacity-100 object-cover w-full h-full"
                 alt="Retail Store">
         </div>
         <div class="absolute inset-0 bg-black/60 z-10"></div>
@@ -115,8 +116,8 @@
                 <p class="text-[10px] uppercase tracking-[0.2em] text-gray-400 mt-3">Happy Customers</p>
             </div>
             <div class="group">
-                <p class="font-serif text-5xl text-brand-dark group-hover:text-brand-gold transition">90%</p>
-                <p class="text-[10px] uppercase tracking-[0.2em] text-gray-400 mt-3">Safe & Natural</p>
+                <p class="font-serif text-5xl text-brand-dark group-hover:text-brand-gold transition">100%</p>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-gray-400 mt-3">UV-Free</p>
             </div>
             <div class="group">
                 <p class="font-serif text-5xl text-brand-dark group-hover:text-brand-gold transition">24/7</p>
@@ -169,338 +170,275 @@
     </section>
 
 
-    <section id="retail" class="py-24 bg-brand-light">
+    <section id="retail" class="py-20 bg-brand-light">
+        <div class="sticky top-24 z-30 bg-brand-light/95 backdrop-blur border-b border-gray-200 mb-16">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex gap-3 overflow-x-auto"><a href="#light" class="px-5 py-2 border border-gray-300 text-[10px] uppercase tracking-widest font-bold hover:bg-brand-dark hover:text-white hover:border-brand-dark transition whitespace-nowrap">Light Therapy</a><a href="#recovery" class="px-5 py-2 border border-gray-300 text-[10px] uppercase tracking-widest font-bold hover:bg-brand-dark hover:text-white hover:border-brand-dark transition whitespace-nowrap">Recovery & Massage</a><a href="#audio" class="px-5 py-2 border border-gray-300 text-[10px] uppercase tracking-widest font-bold hover:bg-brand-dark hover:text-white hover:border-brand-dark transition whitespace-nowrap">Audio & Gaming</a><a href="#accessories" class="px-5 py-2 border border-gray-300 text-[10px] uppercase tracking-widest font-bold hover:bg-brand-dark hover:text-white hover:border-brand-dark transition whitespace-nowrap">Computer Accessories</a></div>
+        </div>
         <div class="max-w-7xl mx-auto px-6">
-
-            <div class="mb-20">
-                <h2 class="font-serif text-4xl mb-12 border-l-4 border-red-600 pl-6 text-brand-dark">Light Therapy
-                    Devices</h2>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-                    <div class="group relative bg-white shadow-sm border border-gray-100 overflow-hidden h-[450px]">
-                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
-                        <div
-                            class="absolute bottom-0 w-full bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                            <h3 class="font-serif text-xl">Halo Elite Max</h3>
-                            <p class="text-xs text-red-400 mb-4">Full Body Energy Recharge</p>
-                            <a href="#"
-                                class="block w-full py-3 bg-red-600 text-center text-[10px] uppercase font-bold tracking-widest">Buy
-                                Now</a>
-                        </div>
-                    </div>
-
-
-
-                    <div class="group relative" style="transition-delay: 100ms;">
-                        <div
-                            class="h-[400px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                            <img src="assets/img/lt1.jpg"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Monitor Light">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                                <h3 class="font-serif text-xl">Eye-Care ScreenBar</h3>
-                                <p class="text-xs text-brand-gold font-bold mb-4">$85.00</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Shop
-                                    Now</a>
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="group relative" style="transition-delay: 100ms;">
-                        <div
-                            class="h-[400px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                            <img src="assets/img/lt3.jpg"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Monitor Light">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                                <h3 class="font-serif text-xl">Eye-Care ScreenBar</h3>
-                                <p class="text-xs text-brand-gold font-bold mb-4">$85.00</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Shop
-                                    Now</a>
-                            </div>
-                        </div>
-                    </div>
-
-
-
-
-                    <div class="group relative" style="transition-delay: 100ms;">
-                        <div
-                            class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                            <img src="https://images.unsplash.com/photo-1519415387722-a1c3bbef716c?auto=format&fit=crop&q=80"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Foot Spa">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                                <h3 class="font-serif text-xl">Sole-Repair NIR Spa</h3>
-                                <p class="text-xs text-red-400 font-bold mb-4">Diabetic Circulation Spec</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Shop
-                                    Spa</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="group relative" style="transition-delay: 200ms;">
-                        <div
-                            class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Therapy Mat">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                                <h3 class="font-serif text-xl">Apex-NIR Recovery Mat</h3>
-                                <p class="text-xs text-red-400 font-bold mb-4">Full-Length Cellular Recharge</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">View
-                                    Full Mat</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="group relative ">
-                        <div
-                            class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                            <img src="assets/img/ltproduct2.jpeg"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Therapy Belt">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                                <h3 class="font-serif text-xl">Flex-Core NIR Belt</h3>
-                                <p class="text-xs text-red-400 font-bold mb-4">Lumbar & Core Recovery</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Shop
-                                    Now</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="group relative ">
-                        <div
-                            class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                            <img src="assets/img/ltproduct3.jpeg"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Handheld Device">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                                <h3 class="font-serif text-xl">Pocket-Heal Pro</h3>
-                                <p class="text-xs text-red-400 font-bold mb-4">Targeted Joint Therapy</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Buy
-                                    Now</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="group relative ">
-                        <div
-                            class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                            <img src="assets/img/ltproduct4.jpeg"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Light Torch">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                                <h3 class="font-serif text-xl">Sonic-Beam Torch</h3>
-                                <p class="text-xs text-red-400 font-bold mb-4">Oral & Ear Care Spec</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">View
-                                    Product</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="group relative ">
-                        <div
-                            class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                            <img src="assets/img/ltproduct5.jpeg"
-                                class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                                alt="Growth Cap">
-                            <div
-                                class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                                <h3 class="font-serif text-xl">Follicle-Stim Cap</h3>
-                                <p class="text-xs text-red-400 font-bold mb-4">Scalp Rejuvenation</p>
-                                <a href="#"
-                                    class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Buy
-                                    Now</a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-
+            <div id="light" class="scroll-mt-44 mb-24">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+                <h2 class="font-serif text-4xl border-l-4 border-red-600 pl-6 text-brand-dark">Light Therapy Devices</h2>
+                <p class="text-sm text-gray-500 max-w-md">Red and near-infrared devices for face, body and targeted spots. Sourced from FDA-registered manufacturers.</p>
             </div>
-        </div>
-
-        <hr class="my-20 border-gray-200">
-
-        <div>
-            <h2 class="font-serif text-4xl mb-12 border-l-4 border-brand-gold pl-6 text-brand-dark">Computer
-                Accessories</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-                <div class="group relative bg-white shadow-sm border border-gray-100 overflow-hidden h-[450px]">
-                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80"
-                        class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
-                    <div
-                        class="absolute bottom-0 w-full bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                        <h3 class="font-serif text-xl">Titan Headset</h3>
-                        <p class="text-xs text-brand-gold mb-4">Crystal Clear Sound</p>
-                        <a href="#"
-                            class="block w-full py-3 bg-brand-gold text-center text-[10px] uppercase font-bold tracking-widest text-brand-dark">Shop
-                            Amazon</a>
+            <!-- products:light -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/full-body-canopy.webp" alt="Halo Elite Max" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Light Therapy</p>
+                        <h3 class="font-serif text-xl mb-2">Halo Elite Max</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Full-body LED canopy. Lie back and cover yourself from head to toe with red and near-infrared light in one session.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Halo Elite Max" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-                <div class="group relative" style="transition-delay: 200ms;">
-                    <div
-                        class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                        <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Growth Cap">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                            <h3 class="font-serif text-xl">Follicle-Stim Cap</h3>
-                            <p class="text-xs text-red-400 font-bold mb-4">Scalp Rejuvenation</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Buy
-                                Now</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/led-dome.webp" alt="Halo Dome" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Light Therapy</p>
+                        <h3 class="font-serif text-xl mb-2">Halo Dome</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Tabletop LED dome that covers the face, neck and chest. Rest your head inside and relax.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Halo Dome" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-
-                <div class="group relative">
-                    <div
-                        class="h-[400px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Mouse">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                            <h3 class="font-serif text-xl">Glide Vertical Mouse</h3>
-                            <p class="text-xs text-brand-gold font-bold mb-4">$79.00</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Buy
-                                Now</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/red-light-panel.webp" alt="Apex-NIR Recovery Panel" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Recovery</p>
+                        <h3 class="font-serif text-xl mb-2">Apex-NIR Recovery Panel</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Red + near-infrared LED panel on a stand. Place it beside you for back, legs and post-workout recovery.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Apex-NIR Recovery Panel" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-                <div class="group relative" style="transition-delay: 100ms;">
-                    <div
-                        class="h-[400px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                        <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Desk Mat">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                            <h3 class="font-serif text-xl">Neon-Glow Mat</h3>
-                            <p class="text-xs text-brand-gold font-bold mb-4">$35.00</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Amazon</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/handheld-wand.webp" alt="Pocket-Heal Pro" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Targeted Care</p>
+                        <h3 class="font-serif text-xl mb-2">Pocket-Heal Pro</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Handheld red light wand for targeted spots like joints, hands and small areas of skin.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Pocket-Heal Pro" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-
-                <div class="group relative">
-                    <div
-                        class="h-[400px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                        <img src="https://images.unsplash.com/photo-1563991655280-cb95c90ca2fb?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="USB Dock">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                            <h3 class="font-serif text-xl">Connect Hub 12-in-1</h3>
-                            <p class="text-xs text-brand-gold font-bold mb-4">$110.00</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Buy
-                                on Amazon</a>
-                        </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/flex-face-mask.webp" alt="Dermal-Photon Mask" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Skin Care</p>
+                        <h3 class="font-serif text-xl mb-2">Dermal-Photon Mask</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Flexible red + near-infrared face mask with adjustable straps. Hands-free, 3 to 5 sessions a week.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Dermal-Photon Mask" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
-
-
-
-
-
-                <div class="group relative">
-                    <div
-                        class="h-[400px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500">
-                        <img src="https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="SSD">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-white/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
-                            <h3 class="font-serif text-xl">Fast-Lane 2TB SSD</h3>
-                            <p class="text-xs text-brand-gold font-bold mb-4">$210.00</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-brand-dark text-white text-[10px] text-center uppercase tracking-widest hover:bg-brand-gold transition">Buy
-                                on Amazon</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="group relative">
-                    <div
-                        class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Knee Wrap">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                            <h3 class="font-serif text-xl">Knee-Recovery Pro</h3>
-                            <p class="text-xs text-red-400 font-bold mb-4">Triple-Wavelength NIR</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Shop
-                                Recovery</a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="group relative">
-                    <div
-                        class="h-[450px] w-full bg-white overflow-hidden relative shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80"
-                            class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-110"
-                            alt="Nasal Light">
-                        <div
-                            class="absolute bottom-0 left-0 right-0 bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                            <h3 class="font-serif text-xl">Neuro-Link Nasal</h3>
-                            <p class="text-xs text-red-400 font-bold mb-4">Brain Bio-Hacking Flux</p>
-                            <a href="#"
-                                class="block w-full py-2 bg-red-600 text-white text-[10px] text-center uppercase tracking-widest hover:bg-white hover:text-red-600 transition font-bold">Buy
-                                Now</a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="group relative bg-white shadow-sm border border-gray-100 overflow-hidden h-[450px]">
-                    <img src="https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&q=80"
-                        class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
-                    <div
-                        class="absolute bottom-0 w-full bg-brand-dark/95 p-6 translate-y-full group-hover:translate-y-0 transition duration-500 text-white">
-                        <h3 class="font-serif text-xl">Ghost Keyboard</h3>
-                        <p class="text-xs text-brand-gold mb-4">Fast & Quiet Typing</p>
-                        <a href="#"
-                            class="block w-full py-3 bg-brand-gold text-center text-[10px] uppercase font-bold tracking-widest text-brand-dark">Shop
-                            Walmart</a>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/led-face-mask-white.webp" alt="LED Facial Mask" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Skin Care</p>
+                        <h3 class="font-serif text-xl mb-2">LED Facial Mask</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Rigid LED facial mask with a handheld controller, for at-home skin care sessions.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="LED Facial Mask" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="mt-24 text-center">
-            <a href="#contact"
-                class="px-16 py-5 bg-brand-dark text-white text-xs uppercase tracking-widest font-bold hover:bg-brand-gold transition shadow-xl">Inquire
-                About Bulk Orders</a>
-        </div>
+            <!-- /products -->
+            </div>
+            <div id="recovery" class="scroll-mt-44 mb-24">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+                <h2 class="font-serif text-4xl border-l-4 border-brand-gold pl-6 text-brand-dark">Recovery &amp; Massage</h2>
+                <p class="text-sm text-gray-500 max-w-md">Wind down after work or training with massage and targeted light.</p>
+            </div>
+            <!-- products:recovery -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/intranasal-light.webp" alt="Neuro-Link Nasal" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Light Therapy</p>
+                        <h3 class="font-serif text-xl mb-2">Neuro-Link Nasal</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Clip-on intranasal red light with a pocket controller. Wear it during a short daily session at your desk.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Neuro-Link Nasal" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/shiatsu-neck-massager.webp" alt="Shiatsu Neck &amp; Back Massager" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Massage</p>
+                        <h3 class="font-serif text-xl mb-2">Shiatsu Neck &amp; Back Massager</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Kneading shiatsu pillow with a soothing heat glow. Use it on your neck, shoulders, back or calves.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Shiatsu Neck &amp; Back Massager" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/foot-massager.webp" alt="Shiatsu Foot Massager" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Massage</p>
+                        <h3 class="font-serif text-xl mb-2">Shiatsu Foot Massager</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Deep-kneading foot massager with air compression and soft washable liners.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Shiatsu Foot Massager" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/massage-gun.webp" alt="Percussion Massage Gun" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Recovery</p>
+                        <h3 class="font-serif text-xl mb-2">Percussion Massage Gun</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Quiet, cordless massage gun with interchangeable heads for warm-ups and post-workout recovery.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Percussion Massage Gun" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+            </div>
+            <!-- /products -->
+            </div>
+            <div id="audio" class="scroll-mt-44 mb-24">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+                <h2 class="font-serif text-4xl border-l-4 border-brand-gold pl-6 text-brand-dark">Audio &amp; Gaming</h2>
+                <p class="text-sm text-gray-500 max-w-md">Headphones and comfort gear for long work and gaming sessions.</p>
+            </div>
+            <!-- products:audio -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/sony-wh-ch720n.webp" alt="Sony WH-CH720N" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Audio</p>
+                        <h3 class="font-serif text-xl mb-2">Sony WH-CH720N</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Lightweight wireless noise-cancelling headphones with long battery life.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$45.00</span><a href="https://www.amazon.com/dp/B0BVPNJP1C" target="_blank" rel="noopener" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Buy on Amazon</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/jlab-headphones.webp" alt="JLab Headphones" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Audio</p>
+                        <h3 class="font-serif text-xl mb-2">JLab Headphones</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Brand-new JLab wireless headphones with a hard travel case.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="https://www.ebay.com/itm/136882731093" target="_blank" rel="noopener" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Buy on eBay</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/headset.webp" alt="Titan Headset" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Audio</p>
+                        <h3 class="font-serif text-xl mb-2">Titan Headset</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Over-ear wireless headphones with soft cushions for long listening sessions.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$189.00</span><a href="#contact" data-product="Titan Headset" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/apex-g-pillow.webp" alt="Apex-G Gaming Pillow" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Gaming</p>
+                        <h3 class="font-serif text-xl mb-2">Apex-G Gaming Pillow</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Premium Dacron filling, robust zips and a twist-and-clip design that packs away.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$55.00</span><a href="#contact" data-product="Apex-G Gaming Pillow" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+            </div>
+            <!-- /products -->
+            </div>
+            <div id="accessories" class="scroll-mt-44 mb-24">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+                <h2 class="font-serif text-4xl border-l-4 border-brand-gold pl-6 text-brand-dark">Computer Accessories</h2>
+                <p class="text-sm text-gray-500 max-w-md">Desk upgrades that make every working day smoother.</p>
+            </div>
+            <!-- products:accessories -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/wireless-mouse.webp" alt="Glide Wireless Mouse" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Accessories</p>
+                        <h3 class="font-serif text-xl mb-2">Glide Wireless Mouse</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Smooth, quiet wireless mouse for work and everyday use.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$79.00</span><a href="#contact" data-product="Glide Wireless Mouse" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/slim-keyboard.webp" alt="Ghost Slim Keyboard" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Accessories</p>
+                        <h3 class="font-serif text-xl mb-2">Ghost Slim Keyboard</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Slim, low-profile wireless keyboard for fast and quiet typing.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$145.00</span><a href="#contact" data-product="Ghost Slim Keyboard" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/mechanical-keyboard.webp" alt="Compact Mechanical Keyboard" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Accessories</p>
+                        <h3 class="font-serif text-xl mb-2">Compact Mechanical Keyboard</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Tenkeyless mechanical keyboard with tactile switches and a small desk footprint.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Compact Mechanical Keyboard" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/hd-webcam.webp" alt="Full HD Webcam" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Accessories</p>
+                        <h3 class="font-serif text-xl mb-2">Full HD Webcam</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">1080p clip-on webcam with built-in microphones for sharp, clear video calls.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Full HD Webcam" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/monitor-stand.webp" alt="Monitor Riser Stand" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Accessories</p>
+                        <h3 class="font-serif text-xl mb-2">Monitor Riser Stand</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Wooden monitor riser that lifts your screen to eye level and frees up space underneath.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Monitor Riser Stand" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/usb-c-hub.webp" alt="USB-C Hub 9-in-1" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Accessories</p>
+                        <h3 class="font-serif text-xl mb-2">USB-C Hub 9-in-1</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">One USB-C port becomes HDMI, USB-A, SD card and power delivery.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$110.00</span><a href="#contact" data-product="USB-C Hub 9-in-1" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/portable-ssd.webp" alt="Portable USB-C SSD" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Storage</p>
+                        <h3 class="font-serif text-xl mb-2">Portable USB-C SSD</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Pocket-size, rugged external SSD for fast backups and file transfers.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="font-serif text-lg">$210.00</span><a href="#contact" data-product="Portable USB-C SSD" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-white"><img src="assets/img/products/power-bank.webp" alt="Portable Power Bank" loading="lazy" width="900" height="675" class="w-full h-full object-contain p-6 transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Accessories</p>
+                        <h3 class="font-serif text-xl mb-2">Portable Power Bank</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Slim aluminium power bank that keeps your phone, earbuds and gadgets charged on the go.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Portable Power Bank" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+                <div class="group bg-white border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden bg-[#f6f5f2]"><img src="assets/img/products/gaming-arm-pillow.webp" alt="Gaming Arm Pillow" loading="lazy" width="900" height="675" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-brand-gold font-bold mb-2">Gaming</p>
+                        <h3 class="font-serif text-xl mb-2">Gaming Arm Pillow</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed mb-6 flex-1">Ergonomic pillow that supports your wrists, arms and elbows during long sessions.</p>
+                        <div class="flex items-center justify-between gap-4"><span class="text-xs text-gray-500">Price on request</span><a href="#contact" data-product="Gaming Arm Pillow" class="px-4 py-2 bg-brand-dark text-white text-[10px] uppercase tracking-widest font-bold hover:bg-brand-gold transition whitespace-nowrap">Order Now</a></div>
+                    </div>
+                </div>
+            </div>
+            <!-- /products -->
+            </div>
+            
+            <div class="bg-white border border-gray-100 p-10 md:p-14 mb-16">
+                <p class="text-brand-gold font-bold tracking-[0.2em] uppercase text-xs text-center mb-3">How ordering works</p>
+                <h2 class="font-serif text-3xl md:text-4xl text-center mb-12">Three simple steps</h2>
+                <div class="grid md:grid-cols-3 gap-10 text-center">
+                    <div><div class="w-12 h-12 mx-auto mb-5 rounded-full border border-brand-gold text-brand-gold flex items-center justify-center font-serif text-xl">1</div>
+                        <h4 class="font-serif text-xl mb-2">Choose your product</h4><p class="text-sm text-gray-500 leading-relaxed">Browse the collection. Tap "Buy" for marketplace items or "Order Now" for everything else.</p></div>
+                    <div><div class="w-12 h-12 mx-auto mb-5 rounded-full border border-brand-gold text-brand-gold flex items-center justify-center font-serif text-xl">2</div>
+                        <h4 class="font-serif text-xl mb-2">We confirm the details</h4><p class="text-sm text-gray-500 leading-relaxed">We reply with the price, stock and delivery time for your location, usually within one business day.</p></div>
+                    <div><div class="w-12 h-12 mx-auto mb-5 rounded-full border border-brand-gold text-brand-gold flex items-center justify-center font-serif text-xl">3</div>
+                        <h4 class="font-serif text-xl mb-2">Delivered to your door</h4><p class="text-sm text-gray-500 leading-relaxed">Your order is checked, packed and shipped, with tracking and a quick-start guide in the box.</p></div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#contact" class="inline-block px-16 py-5 bg-brand-dark text-white text-xs uppercase tracking-widest font-bold hover:bg-brand-gold transition shadow-xl">Inquire About Bulk Orders</a>
+                <p class="text-xs text-gray-500 mt-4">Offices, spas, clinics and gyms get wholesale pricing.</p>
+            </div>
         </div>
     </section>
 
@@ -568,7 +506,8 @@
                             <select id="department" name="request_type" required
                                 class="peer w-full bg-transparent border-b border-gray-300 py-3 text-brand-dark focus:outline-none focus:border-brand-gold transition-colors appearance-none cursor-pointer">
                                 <option value="" disabled selected class="text-gray-400">Select Request Type</option>
-                                <option value="General Consultation">General Consultation</option>
+                                <option value="Product Order">Product Order</option>
+                                    <option value="General Consultation">General Consultation</option>
                                 <option value="Enterprise IT Procurement">Enterprise IT Procurement</option>
                                 <option value="Wholesale Distribution">Wholesale Distribution</option>
                             </select>
@@ -603,8 +542,7 @@
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
 
             <div class="space-y-6">
-                <a href="index.html" class="font-serif text-3xl text-white block">GLO<span class="text-brand-gold">
-                    </span>CONCEPT</a>
+                <a href="index.html" class="font-serif text-3xl text-white flex items-center gap-3"><img src="assets/brand/logo-mark-light.svg" alt="" width="44" height="44" class="w-11 h-11"><span>GLO CONCEPT</span></a>
                 <p class="text-sm leading-relaxed text-gray-500 max-w-xs">
                     Your destination for premium computer hardware and natural healing technology. We bring high-end
                     tech into your daily life.
@@ -636,14 +574,10 @@
             <div>
                 <h5 class="text-white uppercase tracking-widest text-xs font-bold mb-8">Healing Light</h5>
                 <ul class="space-y-4 text-sm">
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Body Recovery
-                            Panels</a></li>
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Skin Health
-                            Masks</a></li>
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Muscle Pain
-                            Belts</a></li>
-                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Sleep Better
-                            Lights</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Handheld Wands</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">LED Face Masks</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Recovery Panels</a></li>
+                    <li><a href="therapy.html" class="hover:text-brand-gold hover:pl-2 transition-all">Full-Body Canopies</a></li>
                 </ul>
             </div>
 
@@ -666,7 +600,7 @@
 
         <div class="border-t border-gray-800 pt-10 mt-8">
             <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
-                <p class="text-xs text-gray-600">© 2026 Glo Concept Inc. All rights reserved.</p>
+                <p class="text-xs text-gray-600">© 2026 Glo Concept Inc. All rights reserved. <span class="block mt-1 text-[10px]">Product photos: Your Best Digs, Tiia Monto, Tracey98, Tony Webster, phithanhviet, androidPT.Oficial, Kaeru (CC BY). Others supplied or CC0.</span></p>
                 <div class="flex space-x-8 mt-4 md:mt-0">
                     <a href="#" class="text-xs text-gray-600 hover:text-white transition">Privacy Policy</a>
                     <a href="#" class="text-xs text-gray-600 hover:text-white transition">Shipping Info</a>
